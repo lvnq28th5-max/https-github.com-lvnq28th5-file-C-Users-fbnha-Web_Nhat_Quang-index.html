@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #030712;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 20px 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 920px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Card Chính */
+.profile-card {
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 24px;
+    padding: 40px;
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5), inset 0 0 15px rgba(56, 189, 248, 0.05);
+    transition: all 0.4s ease;
+}
+
+.profile-card:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.25);
+}
+
+/* Avatar PlayStation */
+.avatar-box {
+    flex-shrink: 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.5), inset 0 0 15px rgba(56, 189, 248, 0.3);
+    transition: all 0.4s ease;
+}
+
+.avatar-box:hover {
+    border-color: #22d3ee;
+    box-shadow: 0 0 40px rgba(34, 211, 238, 0.8), inset 0 0 25px rgba(34, 211, 238, 0.5);
+}
+
+.avatar-box img {
+    width: 68%;
+    height: 68%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+    transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.avatar-box:hover img {
+    transform: scale(1.15) rotate(360deg);
+}
+
+/* Info Text */
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.badge-title {
+    background: #0284c7;
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 4px 14px;
+    border-radius: 20px;
+    width: fit-content;
+    font-weight: 600;
+}
+
+.name {
+    font-size: 2.3rem;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: #38bdf8;
+    font-size: 1.15rem;
+    font-weight: 700;
+    min-height: 1.8rem;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.cursor {
+    animation: blink 0.7s infinite;
+    color: #38bdf8;
+    margin-left: 2px;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.description {
+    color: #94a3b8;
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+/* Tags Kỹ Năng Phát Sáng */
+.tags-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.tag {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: #e2e8f0;
+    font-size: 0.82rem;
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tag:hover {
+    border-color: #38bdf8;
+    color: #ffffff;
+    background: rgba(56, 189, 248, 0.2);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+    transform: translateY(-3px);
+}
+
+/* Button */
+.btn-group {
+    margin-top: 10px;
+}
+
+.btn-primary {
+    background: #0ea5e9;
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 0 20px rgba(14, 165, 233, 0.5);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: #38bdf8;
+    box-shadow: 0 0 30px rgba(56, 189, 248, 0.8);
+    transform: translateY(-2px);
+}
+
+/* Social Grid */
+.contact-section {
+    width: 100%;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #38bdf8;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.social-card {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid #1e293b;
+    border-radius: 16px;
+    padding: 35px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-icon {
+    font-size: 2.5rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.social-card h3 {
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.social-card p {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+/* Hover Đổi Màu Đồng Bộ Cả Viền + Icon + Chữ */
+.social-card.card-red:hover {
+    border-color: #ef4444;
+    box-shadow: 0 0 25px rgba(239, 68, 68, 0.35);
+}
+.social-card.card-red:hover .social-icon,
+.social-card.card-red:hover h3 {
+    color: #ef4444;
+    transform: scale(1.1);
+}
+
+.social-card.card-blue:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.35);
+}
+.social-card.card-blue:hover .social-icon,
+.social-card.card-blue:hover h3 {
+    color: #3b82f6;
+    transform: scale(1.1);
+}
+
+.social-card.card-purple:hover {
+    border-color: #a855f7;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.35);
+}
+.social-card.card-purple:hover .social-icon,
+.social-card.card-purple:hover h3 {
+    color: #a855f7;
+    transform: scale(1.1);
+}
+
+.social-card.card-orange:hover {
+    border-color: #f97316;
+    box-shadow: 0 0 25px rgba(249, 115, 22, 0.35);
+}
+.social-card.card-orange:hover .social-icon,
+.social-card.card-orange:hover h3 {
+    color: #f97316;
+    transform: scale(1.1);
+}
+
+.social-card.card-white:hover {
+    border-color: #ffffff;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.35);
+}
+.social-card.card-white:hover .social-icon,
+.social-card.card-white:hover h3 {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* Khung Châm Ngôn */
+.quote-container {
+    width: 100%;
+    background: rgba(15, 23, 42, 0.4);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 12px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: inset 0 0 10px rgba(56, 189, 248, 0.05);
+}
+
+.quote-mark {
+    color: #38bdf8;
+    font-size: 1.8rem;
+    font-family: Georgia, serif;
+    line-height: 1;
+    font-weight: bold;
+}
+
+.quote-text {
+    color: #cbd5e1;
+    font-size: 0.88rem;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+footer {
+    color: #475569;
+    font-size: 0.8rem;
+    margin-top: 40px;
+}
